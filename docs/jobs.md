@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (26)
+## Current Job Listings (25)
 
-_Generated: 2026-11-28T14:44:46.543Z_
+_Generated: 2026-11-30T17:46:09.843Z_
 
 ### HR Administrator with French
 
@@ -110,13 +110,6 @@ _Generated: 2026-11-28T14:44:46.543Z_
 ### Group Lean HR Project Manager
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Group-Lean-HR-Project-Manager_R-2026035614-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Group-Lean-HR-Project-Manager_R-2026035614-1)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### (NLD) Experienced General Ledger Accountant
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--NLD--TUR--Experienced-General-Ledger-AccountantExperienced-General-Ledger-Accountant_R-2026038320](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--NLD--TUR--Experienced-General-Ledger-AccountantExperienced-General-Ledger-Accountant_R-2026038320)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
