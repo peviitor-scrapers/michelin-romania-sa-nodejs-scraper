@@ -12,9 +12,9 @@
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
 | Last Scraped | 2026-12-11 |
 
-## Current Job Listings (24)
+## Current Job Listings (23)
 
-_Generated: 2026-12-11T19:42:19.470Z_
+_Generated: 2026-12-11T22:39:37.557Z_
 
 ### Travel & Expense Trainee with French
 
@@ -168,12 +168,6 @@ _Generated: 2026-12-11T19:42:19.470Z_
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
-- **Status:** scraped
-
-### ELECTROMECANIC MASINI SI ECHIPAMENTE ELECTRICE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3453475](https://mediere.anofm.ro/app/module/mediere/job/3453475)
-- **Location:** România
 - **Status:** scraped
 
 ### LABORANT DETERMINARI FIZICO-MECANICE
