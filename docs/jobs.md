@@ -10,11 +10,18 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (25)
+## Current Job Listings (24)
 
-_Generated: 2026-11-30T17:46:09.843Z_
+_Generated: 2026-12-11T19:42:19.470Z_
+
+### Travel & Expense Trainee with French
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Travel---Expense-Trainee-with-French_R-2026045865](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Travel---Expense-Trainee-with-French_R-2026045865)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
 
 ### HR Administrator with French
 
@@ -23,16 +30,16 @@ _Generated: 2026-11-30T17:46:09.843Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Trainee Procurement Officer with German or Italian
+### Trainee for Logistics Procurement
 
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260)
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-for-Logistics-Procurement_R-2026045911](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-for-Logistics-Procurement_R-2026045911)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Training Administration Trainee with French
+### Trainee Procurement Officer with German or Italian
 
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Training-Administration-Trainee--French---English-_R-2026041108](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Training-Administration-Trainee--French---English-_R-2026041108)
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
@@ -72,6 +79,13 @@ _Generated: 2026-11-30T17:46:09.843Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
+### Connected Solutions Administrator with Italian
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
 ### Customs & Digital Process Engineering Lead
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1)
@@ -79,9 +93,9 @@ _Generated: 2026-11-30T17:46:09.843Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Connected Solutions Administrator with English
+### Connected Solutions Administrator with German
 
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-English_R-2026043915](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-English_R-2026043915)
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-German_R-2026044423-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-German_R-2026044423-1)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
@@ -121,13 +135,6 @@ _Generated: 2026-11-30T17:46:09.843Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Junior AR Accountant
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-AR-Accountant_R-2026043499](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-AR-Accountant_R-2026043499)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
 ### Junior GL Accountant
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-GL-Accountant_R-2026042700-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-GL-Accountant_R-2026042700-1)
@@ -149,9 +156,16 @@ _Generated: 2026-11-30T17:46:09.843Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Experienced Accounts Receivable Accountant with German
+### Senior Master Data Analyst
 
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Receivable-Accountant-with-German_R-2026043689](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Receivable-Accountant-with-German_R-2026043689)
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### (EBS) Manager Master Data-Products, Services & Vendors, Fleet FR
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
@@ -165,23 +179,5 @@ _Generated: 2026-11-30T17:46:09.843Z_
 ### LABORANT DETERMINARI FIZICO-MECANICE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3441049](https://mediere.anofm.ro/app/module/mediere/job/3441049)
-- **Location:** România
-- **Status:** scraped
-
-### CONFECTIONER DE PRODUSE INDUSTRIALE DIN CAUCIUC
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3434083](https://mediere.anofm.ro/app/module/mediere/job/3434083)
-- **Location:** România
-- **Status:** scraped
-
-### MECANIC UTILAJ
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3434054](https://mediere.anofm.ro/app/module/mediere/job/3434054)
-- **Location:** România
-- **Status:** scraped
-
-### ELECTROMECANIC MASINI SI ECHIPAMENTE ELECTRICE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3434041](https://mediere.anofm.ro/app/module/mediere/job/3434041)
 - **Location:** România
 - **Status:** scraped
