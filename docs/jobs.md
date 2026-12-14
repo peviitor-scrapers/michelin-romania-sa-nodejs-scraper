@@ -10,15 +10,22 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-14 |
 
 ## Current Job Listings (23)
 
-_Generated: 2026-12-13T20:36:44.336Z_
+_Generated: 2026-12-14T23:53:53.859Z_
 
 ### Travel & Expense Trainee with French
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Travel---Expense-Trainee-with-French_R-2026045865](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Travel---Expense-Trainee-with-French_R-2026045865)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### Business Support Controller Trainee
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Business-Support-Controller-Trainee_R-2026045882](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Business-Support-Controller-Trainee_R-2026045882)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
@@ -131,13 +138,6 @@ _Generated: 2026-12-13T20:36:44.336Z_
 ### Senior Master Data Analyst with FR & DE
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026042672](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026042672)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### Junior GL Accountant
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-GL-Accountant_R-2026042700-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Junior-GL-Accountant_R-2026042700-1)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
