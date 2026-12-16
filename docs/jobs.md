@@ -12,9 +12,9 @@
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (21)
+## Current Job Listings (19)
 
-_Generated: 2026-12-16T01:44:09.415Z_
+_Generated: 2026-12-16T16:29:04.960Z_
 
 ### Travel & Expense Trainee with French
 
@@ -51,13 +51,6 @@ _Generated: 2026-12-16T01:44:09.415Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### General Ledger Analyst
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/General-Ledger-Analyst_R-2026040308-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/General-Ledger-Analyst_R-2026040308-1)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
 ### Connected Solutions Administrator with Spanish
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Spanish_R-2026043841](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Spanish_R-2026043841)
@@ -75,13 +68,6 @@ _Generated: 2026-12-16T01:44:09.415Z_
 ### Cost Analyst
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Cost-Analyst_R-2026036597](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Cost-Analyst_R-2026036597)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### Procurement Officer with Polish
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Procurement-Officer-with-Polish_R-2026042677-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Procurement-Officer-with-Polish_R-2026042677-1)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
