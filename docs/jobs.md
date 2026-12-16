@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-14 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (23)
+## Current Job Listings (21)
 
-_Generated: 2026-12-14T23:53:53.859Z_
+_Generated: 2026-12-16T01:44:09.415Z_
 
 ### Travel & Expense Trainee with French
 
@@ -149,13 +149,6 @@ _Generated: 2026-12-14T23:53:53.859Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Experienced Accounts Payable Accountant with French
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Payable-Accountant-with-French_R-2026043548](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Payable-Accountant-with-French_R-2026043548)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
 ### Senior Master Data Analyst
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462)
@@ -168,10 +161,4 @@ _Generated: 2026-12-14T23:53:53.859Z_
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
-- **Status:** scraped
-
-### LABORANT DETERMINARI FIZICO-MECANICE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3441049](https://mediere.anofm.ro/app/module/mediere/job/3441049)
-- **Location:** România
 - **Status:** scraped
