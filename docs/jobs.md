@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (20)
+## Current Job Listings (24)
 
-_Generated: 2026-12-17T12:04:39.305Z_
+_Generated: 2026-12-18T11:45:58.092Z_
 
 ### Travel & Expense Trainee with French
 
@@ -79,6 +79,13 @@ _Generated: 2026-12-17T12:04:39.305Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
+### Connected Solutions Administrator with Italian
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
 ### Customs & Digital Process Engineering Lead
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1)
@@ -89,13 +96,6 @@ _Generated: 2026-12-17T12:04:39.305Z_
 ### Connected Solutions Administrator with German
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-German_R-2026044423-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-German_R-2026044423-1)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### Connected Solutions Administrator with Italian
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Italian_R-2026044422-1)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
@@ -152,6 +152,34 @@ _Generated: 2026-12-17T12:04:39.305Z_
 ### (EBS) Manager Master Data-Products, Services & Vendors, Fleet FR
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Team-Leader-Master-Data---Products--services---vendors_R-2026045134)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### ( FRA, ESM) Senior Master Data Analyst
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME---FRA--ESM--Senior-Master-Data-Analyst_R-2026046594](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME---FRA--ESM--Senior-Master-Data-Analyst_R-2026046594)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### (ESP) Senior Master Data Analyst
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--ESP--Senior-Master-Data-Analyst_R-2026046597](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--ESP--Senior-Master-Data-Analyst_R-2026046597)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### (FRA) Senior Master Data Analyst
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--FRA--Senior-Master-Data-Analyst_R-2026046592](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME--FRA--Senior-Master-Data-Analyst_R-2026046592)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### ( FRA) Senior Master Data Analyst
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME---FRA--Senior-Master-Data-Analyst_R-2026046596](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/XMLNAME---FRA--Senior-Master-Data-Analyst_R-2026046596)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
