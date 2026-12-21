@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (24)
+## Current Job Listings (22)
 
-_Generated: 2026-12-20T11:23:08.246Z_
+_Generated: 2026-12-21T13:48:59.007Z_
 
 ### Travel & Expense Trainee with French
 
@@ -37,13 +37,6 @@ _Generated: 2026-12-20T11:23:08.246Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Trainee for Logistics Procurement
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-for-Logistics-Procurement_R-2026045911](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-for-Logistics-Procurement_R-2026045911)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
 ### Trainee Procurement with French
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-with-French_R-2026045651](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-with-French_R-2026045651)
@@ -54,13 +47,6 @@ _Generated: 2026-12-20T11:23:08.246Z_
 ### Trainee Procurement Officer with German or Italian
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### Connected Solutions Administrator with Spanish
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Spanish_R-2026043841](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Spanish_R-2026043841)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
