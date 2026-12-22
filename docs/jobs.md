@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-21 |
+| Last Scraped | 2026-12-22 |
 
 ## Current Job Listings (22)
 
-_Generated: 2026-12-21T13:48:59.007Z_
+_Generated: 2026-12-22T13:11:08.682Z_
 
 ### Travel & Expense Trainee with French
 
@@ -44,9 +44,9 @@ _Generated: 2026-12-21T13:48:59.007Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Trainee Procurement Officer with German or Italian
+### Payroll Support with Spanish
 
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Trainee-Procurement-Officer-with-German-or-Italian_R-2026042260)
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Payroll-Support-with-Spanish_R-2026046836](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Payroll-Support-with-Spanish_R-2026046836)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
