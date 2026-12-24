@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
-## Current Job Listings (22)
+## Current Job Listings (21)
 
-_Generated: 2026-12-23T12:52:49.011Z_
+_Generated: 2026-12-24T12:56:57.403Z_
 
 ### Travel & Expense Trainee with French
 
@@ -105,13 +105,6 @@ _Generated: 2026-12-23T12:52:49.011Z_
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electromecanic_R-2026022719](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electromecanic_R-2026022719)
 - **Work Mode:** on-site
 - **Location:** Zalău
-- **Status:** scraped
-
-### Group Lean HR Project Manager
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Group-Lean-HR-Project-Manager_R-2026035614-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Group-Lean-HR-Project-Manager_R-2026035614-1)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
 - **Status:** scraped
 
 ### Senior Master Data Analyst with FR & DE
