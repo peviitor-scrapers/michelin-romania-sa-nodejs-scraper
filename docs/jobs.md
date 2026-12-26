@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-25 |
+| Last Scraped | 2026-12-26 |
 
 ## Current Job Listings (21)
 
-_Generated: 2026-12-25T12:49:55.907Z_
+_Generated: 2026-12-26T12:07:00.800Z_
 
 ### Travel & Expense Trainee with French
 
@@ -51,13 +51,6 @@ _Generated: 2026-12-25T12:49:55.907Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Connected Solutions Administrator with Portuguese and Spanish
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Portuguese-and-Spanish_R-2026043845](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Portuguese-and-Spanish_R-2026043845)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
 ### Cost Analyst
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Cost-Analyst_R-2026036597](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Cost-Analyst_R-2026036597)
@@ -68,6 +61,13 @@ _Generated: 2026-12-25T12:49:55.907Z_
 ### Customs & Digital Process Engineering Lead
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Customs---Digital-Process-Engineering-Lead_R-2026040111-1)
+- **Work Mode:** hybrid
+- **Location:** Voluntari
+- **Status:** scraped
+
+### Connected Solutions Administrator with Portuguese and Spanish
+
+- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Portuguese-and-Spanish_R-2026043845](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Connected-Solutions-Administrator-with-Portuguese-and-Spanish_R-2026043845)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
