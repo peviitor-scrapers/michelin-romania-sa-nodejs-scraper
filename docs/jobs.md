@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-26 |
+| Last Scraped | 2026-12-27 |
 
 ## Current Job Listings (21)
 
-_Generated: 2026-12-26T12:07:00.800Z_
+_Generated: 2026-12-27T12:21:08.471Z_
 
 ### Travel & Expense Trainee with French
 
