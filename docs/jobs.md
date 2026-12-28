@@ -14,7 +14,7 @@
 
 ## Current Job Listings (21)
 
-_Generated: 2026-12-28T15:06:15.568Z_
+_Generated: 2026-12-28T17:52:04.364Z_
 
 ### Travel & Expense Trainee with French
 
