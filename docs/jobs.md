@@ -10,11 +10,11 @@
 | Location | JUD. ILFOV, ORŞ. VOLUNTARI, ȘOS BUCUREŞTI-NORD, NR.10, GLOBAL CITY BUSINESS PARK. CLĂDIREA O1. ETAJ 3 ŞI ETAJ 2. CAMERA 1 |
 | Website | [https://www.michelin.ro](https://www.michelin.ro) |
 | Careers | [https://michelinhr.wd3.myworkdayjobs.com/Michelin](https://michelinhr.wd3.myworkdayjobs.com/Michelin) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (22)
+## Current Job Listings (18)
 
-_Generated: 2026-12-30T13:24:10.415Z_
+_Generated: 2026-12-31T13:40:04.708Z_
 
 ### Travel & Expense Trainee with French
 
@@ -86,32 +86,11 @@ _Generated: 2026-12-30T13:24:10.415Z_
 - **Location:** Voluntari
 - **Status:** scraped
 
-### Electrician
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electrician_R-2023028008](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electrician_R-2023028008)
-- **Work Mode:** on-site
-- **Location:** Zalău
-- **Status:** scraped
-
-### Operator producție, Zalău
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Operator-produc-ie--Zalu_R-2023012502](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Operator-produc-ie--Zalu_R-2023012502)
-- **Work Mode:** on-site
-- **Location:** Zalău
-- **Status:** scraped
-
 ### Senior Master Data Analyst
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026027641](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026027641)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
-- **Status:** scraped
-
-### Electromecanic
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electromecanic_R-2026022719](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Zalau-Salaj/Electromecanic_R-2026022719)
-- **Work Mode:** on-site
-- **Location:** Zalău
 - **Status:** scraped
 
 ### Senior Master Data Analyst with FR & DE
@@ -124,13 +103,6 @@ _Generated: 2026-12-30T13:24:10.415Z_
 ### Experienced Accounts Payable Accountant with German
 
 - **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Payable-Accountant-with-German_R-2026043531](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Experienced-Accounts-Payable-Accountant-with-German_R-2026043531)
-- **Work Mode:** hybrid
-- **Location:** Voluntari
-- **Status:** scraped
-
-### Senior Master Data Analyst
-
-- **URL:** [https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Voluntari/Senior-Master-Data-Analyst_R-2026043462)
 - **Work Mode:** hybrid
 - **Location:** Voluntari
 - **Status:** scraped
